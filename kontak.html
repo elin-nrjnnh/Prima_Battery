@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kontak | Prima Battery</title>
+
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+  </head>
+
+  <body>
+    <!-- NAVBAR-->
+    <header class="navbar">
+      <div class="container navbar-container">
+        <a href="index.html" class="logo">
+          <img src="images/logo/logo.png" alt="Prima Battery" />
+        </a>
+
+        <nav class="nav-menu" id="menu">
+          <a href="index.html">Beranda</a>
+          <a href="produk.html">Produk</a>
+          <a href="layanan.html">Layanan</a>
+          <a href="kontak.html" class="active">Kontak</a>
+          <a href="sitemap.html">Sitemap</a>
+        </nav>
+
+        <a href="https://wa.me/6287740943643" target="_blank" class="btn btn-whatsapp">💬 WhatsApp</a>
+        <button type="button" class="menu-toggle" id="tombolMenu" onclick="bukaMenu()">☰</button>
+      </div>
+    </header>
+
+    <main>
+      <!-- HERO KONTAK -->
+      <section class="page-hero hero-kontak">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+          <p class="hero-label">KONTAK</p>
+
+          <h1>Hubungi <span>Prima Battery</span></h1>
+
+          <p class="hero-description">
+            Punya pertanyaan, ingin memanggil layanan 24 jam, atau ingin memberi
+            feedback? Kirim pesan lewat form di bawah, langsung terhubung ke
+            WhatsApp kami.
+          </p>
+        </div>
+      </section>
+
+      <!-- INFO KONTAK DAN FORM -->
+      <section class="contact-section">
+        <div class="container contact-grid">
+          <div class="contact-info" id="info-kontak">
+            <h2>Informasi Kontak</h2>
+
+            <div class="contact-item">
+              <div class="contact-icon">📍</div>
+              <div>
+                <h3>Cabang 1</h3>
+                <p>Jl. Gg. Tengah No.24, Cikampek Utara, Kec. Kota Baru, Karawang, Jawa Barat 41373.</p>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon">📍</div>
+              <div>
+                <h3>Cabang 2</h3>
+                <p>Jalan mahmudi kampung wancimekar cariu, Wancimekar, Kec. Kota Baru, Karawang, Jawa Barat 41374.</p>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon">💬</div>
+              <div>
+                <h3>WhatsApp / Telepon</h3>
+                <p><a href="https://wa.me/6287740943643" target="_blank">0877-4094-3643</a></p>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon">🕒</div>
+              <div>
+                <h3>Jam Layanan</h3>
+                <p>Layanan Panggilan: 24 jam<br />Jam buka toko: 07:00 - 21:00 WIB</p>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon">🎵</div>
+              <div>
+                <h3>TikTok</h3>
+                <p><a href="https://www.tiktok.com/@prima.battery.cikampek?_r=1&_t=ZS-99hcbY92TTR" target="_blank">@prima.battery.cikampek</a></p>
+              </div>
+            </div>
+          </div>
+
+          <form class="contact-form" id="formKontak">
+            <h2>Kirim Pesan</h2>
+
+            <label>
+              Nama
+              <input type="text" id="nama" placeholder="Nama Anda" />
+            </label>
+
+            <label>
+              Nomor WhatsApp
+              <input type="tel" id="nomor" placeholder="Contoh: 081234567890" />
+            </label>
+
+            <label>
+              Jenis Kendaraan
+              <select id="kendaraan">
+                <option>Motor</option>
+                <option>Mobil</option>
+                <option>Sepeda Listrik</option>
+              </select>
+            </label>
+
+            <div>
+              <p class="form-title">Keperluan</p>
+              <div class="option-group">
+                <label class="option"><input type="radio" name="keperluan" value="Tanya produk" checked /> Tanya produk</label>
+                <label class="option"><input type="radio" name="keperluan" value="Layanan panggilan" /> Layanan panggilan</label>
+                <label class="option"><input type="radio" name="keperluan" value="Feedback" /> Feedback</label>
+              </div>
+            </div>
+
+            <label>
+              Pesan
+              <textarea id="pesan" rows="4" placeholder="Tulis pesan Anda"></textarea>
+            </label>
+
+            <label class="option">
+              <input type="checkbox" id="setuju" />
+              Saya setuju pesan ini dikirim lewat WhatsApp
+            </label>
+
+            <button type="button" class="btn btn-primary" onclick="kirimForm()">Kirim Pesan</button>
+          </form>
+        </div>
+      </section>
+
+      <!-- PETA LOKASI -->
+      <section id="peta-lokasi">
+        <div class="container">
+          <div class="section-heading text-center">
+            <p class="section-label">LOKASI</p>
+            <h2>Temukan Kami di Peta</h2>
+          </div>
+
+          <div class="branch-grid">
+            <div class="map-box">
+              <h3>Cabang 1</h3>
+              <iframe
+                title="Peta Prima Battery Cabang 1"
+                src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d7929.917192206918!2d107.4527094!3d-6.399337!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e697261f62e4a7f%3A0x9ee400d5b910e750!2sToko%20Accu%20Prima%20Battery%202!5e0!3m2!1sid!2sid!4v1796565742581!5m2!1sid!2sid"
+                loading="lazy"
+              ></iframe>
+            </div>
+
+            <div class="map-box">
+              <h3>Cabang 2</h3>
+              <iframe
+                title="Peta Prima Battery Cabang 2"
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3964.9802619734232!2d107.4811495!3d-6.396544899999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e696d06dd37794b%3A0x45826c513bfb38cb!2sTOKO%20ACCU%20PRIMA%20BATTREY!5e0!3m2!1sid!2sid!4v1796565952227!5m2!1sid!2sid"
+                loading="lazy"
+              ></iframe>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="container footer-container">
+        <div class="footer-column">
+          <h3>Prima Battery</h3>
+          <p>Solusi aki kendaraan: pemeriksaan, penggantian, pemasangan, hingga layanan panggilan.</p>
+        </div>
+
+        <div class="footer-column">
+          <h3>Lokasi</h3>
+          <p>
+            <strong>Cabang 1</strong><br />
+            Jl. Gg. Tengah No.24, Cikampek Utara, Kec. Kota Baru, Karawang, Jawa Barat 41373.<br />
+            <a href="https://maps.app.goo.gl/xR5pNtC7GVjjXg5N8" target="_blank">Lihat Google Maps →</a>
+          </p>
+          <p>
+            <strong>Cabang 2</strong><br />
+            Jalan mahmudi kampung wancimekar cariu, Wancimekar, Kec. Kota Baru, Karawang, Jawa Barat 41374.<br />
+            <a href="https://maps.app.goo.gl/948g7UpVhgrCAjJU6" target="_blank">Lihat Google Maps →</a>
+          </p>
+        </div>
+
+        <div class="footer-column">
+          <h3>Hubungi Kami</h3>
+          <p>WhatsApp / Telepon: 0877-4094-3643</p>
+          <p>
+            <a href="https://www.tiktok.com/@prima.battery.cikampek?_r=1&_t=ZS-99hcbY92TTR" target="_blank">TikTok</a>
+          </p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="container">
+          <p>© 2026 Prima Battery. All Rights Reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

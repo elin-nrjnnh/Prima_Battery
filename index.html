@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Prima Battery | Solusi Aki Kendaraan</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+  </head>
+  <body>
+    <!-- NAVBAR -->
+    <header class="navbar">
+      <div class="container navbar-container">
+        <a href="index.html" class="logo">
+          <img src="images/logo/logo.png" alt="Prima Battery" />
+        </a>
+        <nav class="nav-menu" id="menu">
+          <a href="index.html" class="active">Beranda</a>
+          <a href="produk.html">Produk</a>
+          <a href="layanan.html">Layanan</a>
+          <a href="kontak.html">Kontak</a>
+          <a href="sitemap.html">Sitemap</a>
+        </nav>
+        <a href="https://wa.me/6287740943643" target="_blank" class="btn btn-whatsapp">💬 WhatsApp</a>
+        <button type="button" class="menu-toggle" id="tombolMenu" onclick="bukaMenu()">☰</button>
+      </div>
+    </header>
+
+    <main>
+      <!-- HERO -->
+      <section class="hero" id="hero">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+          <p class="hero-label">SOLUSI AKI KENDARAAN ANDA</p>
+
+          <h1>
+            Aki Bermasalah?
+            <br />
+            <span>Prima Battery</span> Siap Membantu.
+          </h1>
+
+          <p class="hero-description">
+            Temukan solusi aki kendaraan Anda, mulai dari pemeriksaan,
+            penggantian, hingga layanan antar & pasang aki 24 jam.
+          </p>
+
+          <div class="hero-buttons">
+            <a href="https://wa.me/6287740943643" target="_blank" class="btn btn-primary">Hubungi WhatsApp</a>
+            <a href="https://maps.app.goo.gl/xR5pNtC7GVjjXg5N8" target="_blank" class="btn btn-secondary">Lihat Lokasi</a>
+            <button type="button" id="tombolMusik" class="btn btn-secondary" onclick="mainkanMusik()">🎵 Putar Musik</button>
+          </div>
+
+          <audio id="musik" loop>
+            <source src="audio/musik.mp3" type="audio/mpeg" />
+          </audio>
+        </div>
+      </section>
+
+      <!-- LOGO MEREK -->
+      <section class="brand-section">
+        <div class="brand-marquee">
+          <div class="brand-track">
+            <!-- Kelompok logo 1 -->
+            <div class="brand-group">
+              <img src="images/brand/gs-astra.jpg" alt="GS Astra" />
+              <img src="images/brand/incoe-astra.jpeg" alt="Incoe Astra" />
+              <img src="images/brand/aspira-astra.png" alt="Aspira Astra" />
+              <img src="images/brand/yuasa.png" alt="Yuasa" />
+              <img src="images/brand/motobatt.jpeg" alt="Motobatt" />
+              <img src="images/brand/crank.jpg" alt="Crank" />
+              <img src="images/brand/xpress.png" alt="Xpress" />
+            </div>
+            <div class="brand-group">
+              <img src="images/brand/gs-astra.jpg" alt="GS Astra" />
+              <img src="images/brand/incoe-astra.jpeg" alt="Incoe Astra" />
+              <img src="images/brand/aspira-astra.png" alt="Aspira Astra" />
+              <img src="images/brand/yuasa.png" alt="Yuasa" />
+              <img src="images/brand/motobatt.jpeg" alt="Motobatt" />
+              <img src="images/brand/crank.jpg" alt="Crank" />
+              <img src="images/brand/xpress.png" alt="Xpress" />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- KEUNGGULAN -->
+      <section class="section-dark" id="keunggulan">
+        <div class="container">
+          <div class="section-heading text-center">
+            <p class="section-label">MENGAPA PRIMA BATTERY?</p>
+            <h2>Lebih Dari Sekedar Jual Aki</h2>
+            <p class="section-desc">
+              Kami membantu Anda menemukan solusi aki yang sesuai dengan
+              kebutuhan kendaraan.
+            </p>
+          </div>
+
+          <div class="why-grid">
+            <div class="why-item">
+              <div class="why-icon">01</div>
+              <h3>Pilihan Aki Berkualitas</h3>
+              <p>Tersedia berbagai pilihan aki untuk kebutuhan kendaraan Anda.</p>
+            </div>
+
+            <div class="why-item">
+              <div class="why-icon">02</div>
+              <h3>Pemeriksaan Sebelum Penggantian</h3>
+              <p>Kondisi aki dapat diperiksa terlebih dahulu sebelum menentukan solusi.</p>
+            </div>
+
+            <div class="why-item">
+              <div class="why-icon">03</div>
+              <h3>Layanan Aki yang Lengkap</h3>
+              <p>Berbagai kebutuhan aki tersedia dalam satu tempat.</p>
+            </div>
+
+            <div class="why-item">
+              <div class="why-icon">04</div>
+              <h3>Dua Lokasi untuk Anda</h3>
+              <p>Prima Battery hadir di dua lokasi untuk memudahkan pelanggan.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- LAYANAN UNGGULAN -->
+      <section class="featured-service" id="layanan-unggulan">
+        <div class="container featured-service-container">
+          <div class="featured-service-image">
+            <img src="images/layanan/antar-pasang.jpg" alt="Layanan antar dan pasang aki Prima Battery" />
+          </div>
+
+          <div class="featured-service-content">
+            <p class="section-label">LAYANAN UNGGULAN</p>
+            <h2>Layanan Panggilan <span>24 Jam</span></h2>
+            <p class="featured-text">
+              Saat aki kendaraan bermasalah dan Anda tidak dapat datang ke toko,
+              Prima Battery siap membantu di lokasi Anda.
+            </p>
+            <a href="layanan.html" class="btn btn-primary">Lihat Detail Layanan →</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- PILIHAN AKI -->
+      <section class="section-dark" id="pilihan-aki">
+        <div class="container">
+          <div class="section-heading">
+            <p class="section-label">PRODUK</p>
+            <h2>Pilihan Aki</h2>
+            <p class="section-desc">Temukan pilihan aki sesuai dengan jenis kendaraan Anda.</p>
+          </div>
+
+          <div class="product-category-grid">
+            <div class="product-category-card">
+              <img src="images/produk/aki motor.jpg" alt="Aki Motor" />
+              <div class="product-category-content">
+                <p class="product-category-label">KENDARAAN RODA DUA</p>
+                <h3>Aki Motor</h3>
+                <p class="product-category-text">Pilihan aki untuk berbagai kebutuhan kendaraan roda dua.</p>
+                <a href="produk.html" class="product-category-link">Lihat Detail →</a>
+              </div>
+            </div>
+
+            <div class="product-category-card">
+              <img src="images/produk/aki mobil.jpg" alt="Aki Mobil" />
+              <div class="product-category-content">
+                <p class="product-category-label">KENDARAAN RODA EMPAT</p>
+                <h3>Aki Mobil</h3>
+                <p class="product-category-text">Pilihan aki untuk berbagai kebutuhan kendaraan roda empat.</p>
+                <a href="produk.html" class="product-category-link">Lihat Detail →</a>
+              </div>
+            </div>
+
+            <div class="product-category-card">
+              <img src="images/produk/aki sepeda listrik.jpg" alt="Aki Sepeda Listrik" />
+              <div class="product-category-content">
+                <p class="product-category-label">KENDARAAN LISTRIK</p>
+                <h3>Aki Sepeda Listrik</h3>
+                <p class="product-category-text">Pilihan aki untuk kebutuhan sepeda listrik.</p>
+                <a href="produk.html" class="product-category-link">Lihat Detail →</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="section-button">
+            <a href="produk.html" class="btn btn-primary">Lihat Semua Produk</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- CABANG -->
+      <section class="branch-section" id="cabang">
+        <div class="container">
+          <div class="section-heading">
+            <p class="section-label">LOKASI</p>
+            <h2>Cabang Prima Battery</h2>
+            <p class="section-desc">Temukan lokasi Prima Battery yang paling dekat dengan Anda.</p>
+          </div>
+
+          <div class="branch-grid">
+            <div class="branch-card">
+              <img src="images/toko/cabang 1.jpeg" alt="Prima Battery Cabang 1" />
+              <div class="branch-content">
+                <h3>Prima Battery Cabang 1</h3>
+                <p>📍 Jl. Gg. Tengah No.24, Cikampek Utara, Kec. Kota Baru, Karawang, Jawa Barat 41373.</p>
+                <a href="https://maps.app.goo.gl/xR5pNtC7GVjjXg5N8" target="_blank" class="branch-map">
+                  Lihat Google Maps →
+                </a>
+              </div>
+            </div>
+
+            <div class="branch-card">
+              <img src="images/toko/cabang 2.jpeg" alt="Prima Battery Cabang 2" />
+              <div class="branch-content">
+                <h3>Prima Battery Cabang 2</h3>
+                <p>📍 Jalan mahmudi kampung wancimekar cariu, Wancimekar, Kec. Kota Baru, Karawang, Jawa Barat 41374.</p>
+                <a href="https://maps.app.goo.gl/948g7UpVhgrCAjJU6" target="_blank" class="branch-map">
+                  Lihat Google Maps →
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CTA -->
+      <section class="cta-section">
+        <div class="container cta-content">
+          <div>
+            <h2>Aki Bermasalah? Jangan Tunggu Sampai Mogok.</h2>
+            <p>
+              Hubungi Prima Battery dan dapatkan solusi untuk kebutuhan aki
+              kendaraan Anda.
+            </p>
+          </div>
+
+          <div class="cta-buttons">
+            <a href="https://wa.me/6287740943643" target="_blank" class="btn btn-whatsapp">Hubungi WhatsApp</a>
+            <a href="https://maps.app.goo.gl/xR5pNtC7GVjjXg5N8" target="_blank" class="btn btn-outline">Lihat Lokasi</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="container footer-container">
+        <div class="footer-column">
+          <h3>Prima Battery</h3>
+          <p>Solusi aki kendaraan: pemeriksaan, penggantian, pemasangan, hingga layanan panggilan.</p>
+        </div>
+
+        <div class="footer-column">
+          <h3>Lokasi</h3>
+          <p>
+            <strong>Cabang 1</strong><br />
+            Jl. Gg. Tengah No.24, Cikampek Utara, Kec. Kota Baru, Karawang, Jawa Barat 41373.<br />
+            <a href="https://maps.app.goo.gl/xR5pNtC7GVjjXg5N8" target="_blank">Lihat Google Maps →</a>
+          </p>
+          <p>
+            <strong>Cabang 2</strong><br />
+            Jalan mahmudi kampung wancimekar cariu, Wancimekar, Kec. Kota Baru, Karawang, Jawa Barat 41374.<br />
+            <a href="https://maps.app.goo.gl/948g7UpVhgrCAjJU6" target="_blank">Lihat Google Maps →</a>
+          </p>
+        </div>
+
+        <div class="footer-column">
+          <h3>Hubungi Kami</h3>
+          <p>WhatsApp : 0877-4094-3643</p>
+          <p>Telepon : 0877-4094-3643</p>
+          <p>
+            <a href="https://www.tiktok.com/@prima.battery.cikampek?_r=1&_t=ZS-99hcbY92TTR" target="_blank">TikTok</a>
+          </p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="container">
+          <p>© 2026 Prima Battery. All Rights Reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
